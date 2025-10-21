@@ -97,38 +97,64 @@ export default function LoginPage() {
           }}
         >
           <Box sx={{ maxWidth: 640 }}>
+            {/* Logo + Title */}
             <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1.5 }}>
-              <img src={logo} alt="SANDATA Systems Logo" width="44" height="44" style={{ borderRadius: 8 }} />
-              <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: 0.5, color: "#fff" }}>
+              <img
+                src={logo}
+                alt="SANDATA Systems Logo"
+                width="44"
+                height="44"
+                style={{ borderRadius: 8 }}
+              />
+              <Typography
+                variant="h5"
+                sx={{ fontWeight: 800, letterSpacing: 0.5, color: "#fff" }}
+              >
                 SANDATA
               </Typography>
             </Box>
 
             <Typography
-              variant="subtitle1"
-              sx={{ fontWeight: 600, lineHeight: 1.25, color: "#fff", display: { xs: "block", md: "none" } }}
-            >
-              Science-based Analytics to Detect Anomalies, Promote Transparency and Accountability
-            </Typography>
-
-            <Typography
               variant="h6"
-              sx={{ fontWeight: 600, mb: 1, lineHeight: 1.3, color: "#fff", display: { xs: "none", md: "block" } }}
+              sx={{
+                fontWeight: 600,
+                mb: 1,
+                lineHeight: 1.3,
+                color: "#fff",
+                display: { xs: "none", md: "block" },
+              }}
             >
-              Science-based Analytics to Detect Anomalies, Promote Transparency and Accountability
+              Spatial Analytics for National Development, Accountability, and Transparent Audits
             </Typography>
 
-            <Typography
-              variant="body2"
-              sx={{ opacity: 0.95, mt: 1.5, color: "#f2f2f2", display: { xs: "none", md: "block" } }}
+            {/* Description */}
+            <Box
+              sx={{
+                opacity: 0.95,
+                mt: 1.5,
+                color: "#f2f2f2",
+                display: { xs: "none", md: "block" },
+              }}
             >
-              SANDATA Systems is an Anti-Fraud Technology Platform developed by the <b>DENR</b> and <b>PSBD, Inc.</b> that uses satellite imagery,
-              spatial analytics, blockchain, and AI to detect and prevent anomalies in government-funded infrastructure projects. It has successfully
-              identified potential fraud in over 3,000 projects and aims to become a national platform for transparent and science-based monitoring of
-              public spending.
-            </Typography>
+              <Typography variant="body2" sx={{ mb: 1.5 }}>
+                It is a proprietary <strong>geospatial intelligence platform</strong> designed to help governments and institutions <strong>see, verify, and act on data with precision</strong>. By combining <strong>satellite imagery</strong>, <strong>spatial analytics</strong>, and <strong>AI-driven anomaly detection</strong>, SANDATA enables transparent monitoring of <strong>infrastructure projects, resource utilization, and public spending</strong>.
+              </Typography>
+
+              <Typography variant="body2" sx={{ mb: 1.5 }}>
+                Developed under <strong>PSBD, Inc.</strong>, SANDATA supports the Philippines’ vision of <strong>digital governance rooted in trust and accountability</strong>. It transforms maps into <strong>instruments of good governance</strong>—allowing agencies to <strong>track development in real time</strong>, <strong>detect irregularities before they become losses</strong>, and conduct <strong>transparent audits</strong> that build public confidence.
+              </Typography>
+
+              <Typography variant="body2" sx={{ mb: 1.5 }}>
+                SANDATA also features <strong>ARNISS</strong>—the <strong>Automated Reporting and National Infrastructure Surveillance System</strong>—the platform’s <strong>mobile and surveillance arm</strong>. ARNISS enables field teams to capture <strong>geotagged photos, reports, and site observations</strong> that automatically sync with the SANDATA platform for <strong>validation, progress tracking, and transparent audits</strong>.
+              </Typography>
+
+              <Typography variant="body2">
+                Together, <strong>SANDATA</strong> and <strong>ARNISS</strong> create an <strong>end-to-end, intelligence-driven audit system</strong> that turns every project site into a <strong>point of accountability</strong> and every satellite image into <strong>proof of progress</strong>. Through SANDATA, <strong>transparency becomes visible.</strong>
+              </Typography>
+            </Box>
           </Box>
         </Box>
+
 
         {/* Desktop footer */}
         <Box
@@ -175,7 +201,7 @@ export default function LoginPage() {
           py: { xs: 2, sm: 3, md: 6 },
         }}
       >
-        <Paper elevation={6} sx={{ width: "100%", maxWidth: 420, p: { xs: 3, sm: 4 }, borderRadius: 3 }}>
+        <Paper elevation={6} sx={{ width: "100%", maxWidth: 440, p: { xs: 3, sm: 4 }, borderRadius: 3 }}>
           <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
             <img src={logo} alt="SANDATA Systems Logo" width="36" height="36" style={{ borderRadius: 4 }} />
             <Typography variant="h6" sx={{ fontWeight: 700, letterSpacing: 0.5, userSelect: "none" }}>
